@@ -72,7 +72,7 @@ jobs:
         run: |
           pip install -q -U huggingface_hub
           hf upload "$HF_REPO" . . --repo-type dataset \
-            --include "data/*" "README.md" "datapackage.json" "CITATION.cff" "LICENSE.md" \
+            --include "data/*" --include "README.md" --include "datapackage.json" --include "CITATION.cff" --include "LICENSE.md" \
             --commit-message "Data update $(date -u +%Y-%m-%d)"
 
       - name: Mirror to Kaggle
