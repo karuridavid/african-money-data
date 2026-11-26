@@ -31,6 +31,8 @@ configs:
 
 # African Money Data
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24561517.svg)](https://doi.org/10.5281/zenodo.24561517)
+
 Open data on the money rules people across Africa deal with every day: what comes off a payslip, what a mobile money transfer costs, and what the central bank and inflation are doing.
 
 - **PAYE and income tax bands** for 12 countries: Kenya, Uganda, Tanzania, Nigeria, Ghana, South Africa, Zambia, Zimbabwe, Botswana, Namibia, Lesotho and Malawi.
@@ -43,7 +45,7 @@ Open data on the money rules people across Africa deal with every day: what come
 
 Every row says when it was last checked against the official source and links to the SwiftPesa page it comes from, which lists those sources (revenue authorities, central banks, mobile money operators).
 
-The data is updated weekly from the [SwiftPesa Open Data API](https://swiftpesa.co.ke/developers/), which powers the calculators on [swiftpesa.co.ke](https://swiftpesa.co.ke/). Each change is tagged as a release.
+The data is updated weekly from the [SwiftPesa Open Data API](https://swiftpesa.co.ke/developers/), which powers the calculators on [swiftpesa.co.ke](https://swiftpesa.co.ke/). Each change is tagged as a release and archived on [Zenodo](https://doi.org/10.5281/zenodo.24561517). Mirrors: [Hugging Face](https://huggingface.co/datasets/swiftpesa/african-money-data) and Kaggle.
 
 ## Files
 
@@ -84,7 +86,7 @@ Docs: https://swiftpesa.co.ke/developers/ · OpenAPI: https://swiftpesa.co.ke/ap
 Source: <a href="https://swiftpesa.co.ke/developers/">SwiftPesa</a>
 ```
 
-If you show figures for one calculator, link to that calculator's page instead (the `source_page` column). For papers, use the citation in `CITATION.cff`.
+If you show figures for one calculator, link to that calculator's page instead (the `source_page` column). For papers, cite the DOI [10.5281/zenodo.24561517](https://doi.org/10.5281/zenodo.24561517) (always the latest version) or use `CITATION.cff`.
 
 The scripts in this repository are MIT licensed.
 

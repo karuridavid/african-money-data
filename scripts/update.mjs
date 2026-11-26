@@ -71,7 +71,7 @@ if (kaggleUser) {
         subtitle: "Tax bands, payroll deductions, mobile money charges and central bank rates",
         description: (await readFile(new URL("README.md", ROOT), "utf8")).replace(/^---[\s\S]*?---\n/, ""),
         licenses: [{ name: "CC-BY-4.0" }],
-        keywords: ["finance", "africa", "tax", "economics"],
+        keywords: ["finance", "africa", "economics", "government"],
         resources: resources.map((r) => ({ path: r.path.replace(/^data\//, ""), description: r.description })),
       },
       null,

@@ -5,6 +5,7 @@ type: dataset
 authors:
   - name: SwiftPesa
     website: "https://swiftpesa.co.ke/"
+doi: 10.5281/zenodo.24561517
 url: "https://swiftpesa.co.ke/developers/"
 repository-code: "https://github.com/karuridavid/african-money-data"
 license: CC-BY-4.0
