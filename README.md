@@ -63,10 +63,15 @@ Rates in the rules are decimals (`0.3` = 30%) unless the column name says `pct`.
 
 ## Live API
 
-The same data, plus a calculator endpoint, with no key needed:
+The same data plus calculations, with no key needed. Every calculation includes a plain-English summary:
 
 ```bash
-curl "https://swiftpesa.co.ke/api/open/v1/calculators/kenya-paye-calculator/calculate/?gross=100000"
+curl -L "https://swiftpesa.co.ke/api/open/v1/paye/kenya/?gross=150k"
+# "On KES 150,000 a month you take home KES 103,618.15: KES 33,526.85 income tax and
+#  KES 12,855 in NSSF, SHIF, Housing levy. Effective tax rate 22.4%, marginal rate 30%."
+
+curl -L "https://swiftpesa.co.ke/api/open/v1/mobile-money/ghana/?amount=500"
+curl -L "https://swiftpesa.co.ke/api/open/v1/countries/south-africa/"
 ```
 
 Docs: https://swiftpesa.co.ke/developers/ · OpenAPI: https://swiftpesa.co.ke/api/open/v1/openapi.json
