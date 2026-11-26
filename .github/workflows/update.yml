@@ -78,7 +78,7 @@ jobs:
       - name: Mirror to Kaggle
         if: (steps.release.outputs.changed == 'true' || inputs.force_mirror) && env.KAGGLE_KEY != ''
         run: |
-          pip install -q -U kaggle
+          pip install -q -U kaggle six
           cp dataset-metadata.json data/
           if kaggle datasets status "$KAGGLE_USERNAME/african-money-data" >/dev/null 2>&1; then
             kaggle datasets version -p data -m "Data update $(date -u +%Y-%m-%d)"
