@@ -1,0 +1,18 @@
+{
+  "profile": "data-package",
+  "name": "african-money-data",
+  "title": "African Money Data: PAYE tax bands, payroll deductions, mobile money charges and central bank rates",
+  "description": "Open data on the money rules that shape everyday finances in African countries: PAYE and income tax bands, payroll deductions and reliefs, mobile money and bank transfer charges, SACCO dividends, Kenya's KRA vehicle CRSP schedule, and central bank indicators. Every record links to its official sources and the date it was last verified. Built from the SwiftPesa Open Data API.",
+  "homepage": "https://swiftpesa.co.ke/developers/",
+  "version": "1.0.0",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0 International",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "contributors": [{ "title": "SwiftPesa", "path": "https://swiftpesa.co.ke/", "role": "author" }],
+  "keywords": ["Africa", "PAYE", "income tax", "payroll", "mobile money", "M-Pesa", "fees", "inflation", "central bank rate", "Kenya", "Nigeria", "South Africa", "Ghana", "Uganda", "Tanzania"],
+  "resources": []
+}

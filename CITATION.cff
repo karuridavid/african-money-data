@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this data, please cite it as below and link to https://swiftpesa.co.ke/developers/"
+title: "African Money Data: PAYE tax bands, payroll deductions, mobile money charges and central bank rates"
+type: dataset
+authors:
+  - name: SwiftPesa
+    website: "https://swiftpesa.co.ke/"
+url: "https://swiftpesa.co.ke/developers/"
+repository-code: "https://github.com/karuridavid/african-money-data"
+license: CC-BY-4.0
+keywords:
+  - Africa
+  - PAYE
+  - income tax
+  - mobile money
+  - payroll
+  - central bank rates

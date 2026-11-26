@@ -1,0 +1,76 @@
+country,calculator,currency,bank,bank_name,amount_min,amount_max,fee,tax_rate,tax_label,tax_included,verified_at,source_page
+ke,pesalink-charges-calculator,KES,kcb,KCB Bank,1,1000,0,0.15,excise duty,false,2026-10-20,https://swiftpesa.co.ke/calculator/pesalink-charges-calculator/
+ke,pesalink-charges-calculator,KES,kcb,KCB Bank,1001,999999,20,0.15,excise duty,false,2026-10-20,https://swiftpesa.co.ke/calculator/pesalink-charges-calculator/
+ke,pesalink-charges-calculator,KES,coop,Co-operative Bank,1,1000,0,0.15,excise duty,false,2026-10-20,https://swiftpesa.co.ke/calculator/pesalink-charges-calculator/
+ke,pesalink-charges-calculator,KES,coop,Co-operative Bank,1001,999999,20,0.15,excise duty,false,2026-10-20,https://swiftpesa.co.ke/calculator/pesalink-charges-calculator/
+ke,pesalink-charges-calculator,KES,ncba,NCBA (NCBA Now app),1,1000,0,0.15,excise duty,false,2026-10-20,https://swiftpesa.co.ke/calculator/pesalink-charges-calculator/
+ke,pesalink-charges-calculator,KES,ncba,NCBA (NCBA Now app),1001,999999,20,0.15,excise duty,false,2026-10-20,https://swiftpesa.co.ke/calculator/pesalink-charges-calculator/
+ke,pesalink-charges-calculator,KES,absa,Absa Bank Kenya,1,1000,0,0.15,excise duty,false,2026-10-20,https://swiftpesa.co.ke/calculator/pesalink-charges-calculator/
+ke,pesalink-charges-calculator,KES,absa,Absa Bank Kenya,1001,999999,20,0.15,excise duty,false,2026-10-20,https://swiftpesa.co.ke/calculator/pesalink-charges-calculator/
+ke,pesalink-charges-calculator,KES,stanbic,Stanbic Bank,1,1000,0,0.15,excise duty,false,2026-10-20,https://swiftpesa.co.ke/calculator/pesalink-charges-calculator/
+ke,pesalink-charges-calculator,KES,stanbic,Stanbic Bank,1001,999999,20,0.15,excise duty,false,2026-10-20,https://swiftpesa.co.ke/calculator/pesalink-charges-calculator/
+ke,pesalink-charges-calculator,KES,dtb,Diamond Trust Bank (DTB),1,1000,0,0.15,excise duty,false,2026-10-20,https://swiftpesa.co.ke/calculator/pesalink-charges-calculator/
+ke,pesalink-charges-calculator,KES,dtb,Diamond Trust Bank (DTB),1001,999999,20,0.15,excise duty,false,2026-10-20,https://swiftpesa.co.ke/calculator/pesalink-charges-calculator/
+ke,pesalink-charges-calculator,KES,prime,Prime Bank,1,1000,0,0.15,excise duty,false,2026-10-20,https://swiftpesa.co.ke/calculator/pesalink-charges-calculator/
+ke,pesalink-charges-calculator,KES,prime,Prime Bank,1001,999999,20,0.15,excise duty,false,2026-10-20,https://swiftpesa.co.ke/calculator/pesalink-charges-calculator/
+ke,pesalink-charges-calculator,KES,hfc,HFC (HF Group),1,1000,0,0.15,excise duty,false,2026-10-20,https://swiftpesa.co.ke/calculator/pesalink-charges-calculator/
+ke,pesalink-charges-calculator,KES,hfc,HFC (HF Group),1001,999999,20,0.15,excise duty,false,2026-10-20,https://swiftpesa.co.ke/calculator/pesalink-charges-calculator/
+ke,pesalink-charges-calculator,KES,nbk,National Bank of Kenya,1,1000,0,0.15,excise duty,false,2026-10-20,https://swiftpesa.co.ke/calculator/pesalink-charges-calculator/
+ke,pesalink-charges-calculator,KES,nbk,National Bank of Kenya,1001,999999,20,0.15,excise duty,false,2026-10-20,https://swiftpesa.co.ke/calculator/pesalink-charges-calculator/
+ke,pesalink-charges-calculator,KES,abc,ABC Bank,1,1000,0,0.15,excise duty,false,2026-10-20,https://swiftpesa.co.ke/calculator/pesalink-charges-calculator/
+ke,pesalink-charges-calculator,KES,abc,ABC Bank,1001,999999,20,0.15,excise duty,false,2026-10-20,https://swiftpesa.co.ke/calculator/pesalink-charges-calculator/
+ke,pesalink-charges-calculator,KES,access,Access Bank Kenya,1,1000,0,0.15,excise duty,false,2026-10-20,https://swiftpesa.co.ke/calculator/pesalink-charges-calculator/
+ke,pesalink-charges-calculator,KES,access,Access Bank Kenya,1001,999999,20,0.15,excise duty,false,2026-10-20,https://swiftpesa.co.ke/calculator/pesalink-charges-calculator/
+ke,pesalink-charges-calculator,KES,baroda,Bank of Baroda,1,1000,0,0.15,excise duty,false,2026-10-20,https://swiftpesa.co.ke/calculator/pesalink-charges-calculator/
+ke,pesalink-charges-calculator,KES,baroda,Bank of Baroda,1001,999999,20,0.15,excise duty,false,2026-10-20,https://swiftpesa.co.ke/calculator/pesalink-charges-calculator/
+ke,pesalink-charges-calculator,KES,cib,Commercial International Bank (CIB),1,1000,0,0.15,excise duty,false,2026-10-20,https://swiftpesa.co.ke/calculator/pesalink-charges-calculator/
+ke,pesalink-charges-calculator,KES,cib,Commercial International Bank (CIB),1001,999999,20,0.15,excise duty,false,2026-10-20,https://swiftpesa.co.ke/calculator/pesalink-charges-calculator/
+ke,pesalink-charges-calculator,KES,citi,Citibank Kenya,1,1000,0,0.15,excise duty,false,2026-10-20,https://swiftpesa.co.ke/calculator/pesalink-charges-calculator/
+ke,pesalink-charges-calculator,KES,citi,Citibank Kenya,1001,999999,20,0.15,excise duty,false,2026-10-20,https://swiftpesa.co.ke/calculator/pesalink-charges-calculator/
+ke,pesalink-charges-calculator,KES,consolidated,Consolidated Bank,1,1000,0,0.15,excise duty,false,2026-10-20,https://swiftpesa.co.ke/calculator/pesalink-charges-calculator/
+ke,pesalink-charges-calculator,KES,consolidated,Consolidated Bank,1001,999999,20,0.15,excise duty,false,2026-10-20,https://swiftpesa.co.ke/calculator/pesalink-charges-calculator/
+ke,pesalink-charges-calculator,KES,credit,Credit Bank,1,1000,0,0.15,excise duty,false,2026-10-20,https://swiftpesa.co.ke/calculator/pesalink-charges-calculator/
+ke,pesalink-charges-calculator,KES,credit,Credit Bank,1001,999999,20,0.15,excise duty,false,2026-10-20,https://swiftpesa.co.ke/calculator/pesalink-charges-calculator/
+ke,pesalink-charges-calculator,KES,ecobank,Ecobank Kenya,1,1000,0,0.15,excise duty,false,2026-10-20,https://swiftpesa.co.ke/calculator/pesalink-charges-calculator/
+ke,pesalink-charges-calculator,KES,ecobank,Ecobank Kenya,1001,999999,20,0.15,excise duty,false,2026-10-20,https://swiftpesa.co.ke/calculator/pesalink-charges-calculator/
+ke,pesalink-charges-calculator,KES,paramount,Paramount Bank,1,1000,0,0.15,excise duty,false,2026-10-20,https://swiftpesa.co.ke/calculator/pesalink-charges-calculator/
+ke,pesalink-charges-calculator,KES,paramount,Paramount Bank,1001,999999,20,0.15,excise duty,false,2026-10-20,https://swiftpesa.co.ke/calculator/pesalink-charges-calculator/
+ke,pesalink-charges-calculator,KES,sbm,SBM Bank,1,1000,0,0.15,excise duty,false,2026-10-20,https://swiftpesa.co.ke/calculator/pesalink-charges-calculator/
+ke,pesalink-charges-calculator,KES,sbm,SBM Bank,1001,999999,20,0.15,excise duty,false,2026-10-20,https://swiftpesa.co.ke/calculator/pesalink-charges-calculator/
+ke,pesalink-charges-calculator,KES,uba,UBA Kenya,1,1000,0,0.15,excise duty,false,2026-10-20,https://swiftpesa.co.ke/calculator/pesalink-charges-calculator/
+ke,pesalink-charges-calculator,KES,uba,UBA Kenya,1001,999999,20,0.15,excise duty,false,2026-10-20,https://swiftpesa.co.ke/calculator/pesalink-charges-calculator/
+ke,pesalink-charges-calculator,KES,victoria,Victoria Commercial Bank,1,1000,0,0.15,excise duty,false,2026-10-20,https://swiftpesa.co.ke/calculator/pesalink-charges-calculator/
+ke,pesalink-charges-calculator,KES,victoria,Victoria Commercial Bank,1001,999999,20,0.15,excise duty,false,2026-10-20,https://swiftpesa.co.ke/calculator/pesalink-charges-calculator/
+ke,pesalink-charges-calculator,KES,caritas,Caritas Microfinance Bank,1,1000,0,0.15,excise duty,false,2026-10-20,https://swiftpesa.co.ke/calculator/pesalink-charges-calculator/
+ke,pesalink-charges-calculator,KES,caritas,Caritas Microfinance Bank,1001,999999,20,0.15,excise duty,false,2026-10-20,https://swiftpesa.co.ke/calculator/pesalink-charges-calculator/
+ke,pesalink-charges-calculator,KES,choice,Choice Microfinance Bank,1,1000,0,0.15,excise duty,false,2026-10-20,https://swiftpesa.co.ke/calculator/pesalink-charges-calculator/
+ke,pesalink-charges-calculator,KES,choice,Choice Microfinance Bank,1001,999999,20,0.15,excise duty,false,2026-10-20,https://swiftpesa.co.ke/calculator/pesalink-charges-calculator/
+ke,pesalink-charges-calculator,KES,faulu,Faulu Microfinance Bank,1,1000,0,0.15,excise duty,false,2026-10-20,https://swiftpesa.co.ke/calculator/pesalink-charges-calculator/
+ke,pesalink-charges-calculator,KES,faulu,Faulu Microfinance Bank,1001,999999,20,0.15,excise duty,false,2026-10-20,https://swiftpesa.co.ke/calculator/pesalink-charges-calculator/
+ke,pesalink-charges-calculator,KES,equity,Equity Bank,1,1000,0,0.15,excise duty,false,2026-10-20,https://swiftpesa.co.ke/calculator/pesalink-charges-calculator/
+ke,pesalink-charges-calculator,KES,equity,Equity Bank,1001,100000,50,0.15,excise duty,false,2026-10-20,https://swiftpesa.co.ke/calculator/pesalink-charges-calculator/
+ke,pesalink-charges-calculator,KES,equity,Equity Bank,100001,999999,100,0.15,excise duty,false,2026-10-20,https://swiftpesa.co.ke/calculator/pesalink-charges-calculator/
+ke,pesalink-charges-calculator,KES,stanchart,Standard Chartered,10,500,0,0.15,excise duty,false,2026-10-20,https://swiftpesa.co.ke/calculator/pesalink-charges-calculator/
+ke,pesalink-charges-calculator,KES,stanchart,Standard Chartered,501,10000,40,0.15,excise duty,false,2026-10-20,https://swiftpesa.co.ke/calculator/pesalink-charges-calculator/
+ke,pesalink-charges-calculator,KES,stanchart,Standard Chartered,10001,50000,80,0.15,excise duty,false,2026-10-20,https://swiftpesa.co.ke/calculator/pesalink-charges-calculator/
+ke,pesalink-charges-calculator,KES,stanchart,Standard Chartered,50001,100000,120,0.15,excise duty,false,2026-10-20,https://swiftpesa.co.ke/calculator/pesalink-charges-calculator/
+ke,pesalink-charges-calculator,KES,stanchart,Standard Chartered,100001,200000,160,0.15,excise duty,false,2026-10-20,https://swiftpesa.co.ke/calculator/pesalink-charges-calculator/
+ke,pesalink-charges-calculator,KES,stanchart,Standard Chartered,200001,500000,200,0.15,excise duty,false,2026-10-20,https://swiftpesa.co.ke/calculator/pesalink-charges-calculator/
+ke,pesalink-charges-calculator,KES,stanchart,Standard Chartered,500001,999999,250,0.15,excise duty,false,2026-10-20,https://swiftpesa.co.ke/calculator/pesalink-charges-calculator/
+ke,pesalink-charges-calculator,KES,im,I&M Bank,10,500,0,0.15,excise duty,false,2026-10-20,https://swiftpesa.co.ke/calculator/pesalink-charges-calculator/
+ke,pesalink-charges-calculator,KES,im,I&M Bank,501,10000,44,0.15,excise duty,false,2026-10-20,https://swiftpesa.co.ke/calculator/pesalink-charges-calculator/
+ke,pesalink-charges-calculator,KES,im,I&M Bank,10001,50000,66,0.15,excise duty,false,2026-10-20,https://swiftpesa.co.ke/calculator/pesalink-charges-calculator/
+ke,pesalink-charges-calculator,KES,im,I&M Bank,50001,100000,87,0.15,excise duty,false,2026-10-20,https://swiftpesa.co.ke/calculator/pesalink-charges-calculator/
+ke,pesalink-charges-calculator,KES,im,I&M Bank,100001,200000,109,0.15,excise duty,false,2026-10-20,https://swiftpesa.co.ke/calculator/pesalink-charges-calculator/
+ke,pesalink-charges-calculator,KES,im,I&M Bank,200001,500000,131,0.15,excise duty,false,2026-10-20,https://swiftpesa.co.ke/calculator/pesalink-charges-calculator/
+ke,pesalink-charges-calculator,KES,im,I&M Bank,500001,999999,163,0.15,excise duty,false,2026-10-20,https://swiftpesa.co.ke/calculator/pesalink-charges-calculator/
+ke,pesalink-charges-calculator,KES,gtbank,GTBank Kenya,1,1000,0,0.15,excise duty,false,2026-10-20,https://swiftpesa.co.ke/calculator/pesalink-charges-calculator/
+ke,pesalink-charges-calculator,KES,gtbank,GTBank Kenya,1001,5000,5,0.15,excise duty,false,2026-10-20,https://swiftpesa.co.ke/calculator/pesalink-charges-calculator/
+ke,pesalink-charges-calculator,KES,gtbank,GTBank Kenya,5001,999999,20,0.15,excise duty,false,2026-10-20,https://swiftpesa.co.ke/calculator/pesalink-charges-calculator/
+ke,pesalink-charges-calculator,KES,family,Family Bank,10,500,0,0.15,excise duty,false,2026-10-20,https://swiftpesa.co.ke/calculator/pesalink-charges-calculator/
+ke,pesalink-charges-calculator,KES,family,Family Bank,501,10000,50,0.15,excise duty,false,2026-10-20,https://swiftpesa.co.ke/calculator/pesalink-charges-calculator/
+ke,pesalink-charges-calculator,KES,family,Family Bank,10001,50000,60,0.15,excise duty,false,2026-10-20,https://swiftpesa.co.ke/calculator/pesalink-charges-calculator/
+ke,pesalink-charges-calculator,KES,family,Family Bank,50001,100000,70,0.15,excise duty,false,2026-10-20,https://swiftpesa.co.ke/calculator/pesalink-charges-calculator/
+ke,pesalink-charges-calculator,KES,family,Family Bank,100001,200000,100,0.15,excise duty,false,2026-10-20,https://swiftpesa.co.ke/calculator/pesalink-charges-calculator/
+ke,pesalink-charges-calculator,KES,family,Family Bank,200001,500000,150,0.15,excise duty,false,2026-10-20,https://swiftpesa.co.ke/calculator/pesalink-charges-calculator/
+ke,pesalink-charges-calculator,KES,family,Family Bank,500001,999999,200,0.15,excise duty,false,2026-10-20,https://swiftpesa.co.ke/calculator/pesalink-charges-calculator/

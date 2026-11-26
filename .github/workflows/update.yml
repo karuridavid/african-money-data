@@ -1,0 +1,68 @@
+name: Update dataset
+
+# Weekly rebuild from the public SwiftPesa API. When anything changed:
+# commit, tag a release (Zenodo archives each release with a DOI), then
+# mirror to Hugging Face and Kaggle if their secrets are set.
+on:
+  schedule:
+    - cron: "15 4 * * 1" # Mondays 04:15 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: update-dataset
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    env:
+      HF_TOKEN: ${{ secrets.HF_TOKEN }}
+      HF_REPO: ${{ vars.HF_DATASET_REPO }}
+      KAGGLE_USERNAME: ${{ secrets.KAGGLE_USERNAME }}
+      KAGGLE_KEY: ${{ secrets.KAGGLE_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Rebuild from the API
+        run: node scripts/update.mjs
+
+      - name: Commit and release if changed
+        id: release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add -A data datapackage.json
+          if git diff --cached --quiet; then
+            echo "No changes."
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          git config user.name "swiftpesa-data-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          tag="v$(date -u +%Y.%m.%d)"
+          git commit -m "Data update ${tag#v}"
+          git push
+          git diff --stat HEAD~1 HEAD -- data > /tmp/notes.txt
+          gh release create "$tag" --title "Data ${tag#v}" --notes-file /tmp/notes.txt
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+
+      - name: Mirror to Hugging Face
+        if: steps.release.outputs.changed == 'true' && env.HF_TOKEN != '' && env.HF_REPO != ''
+        run: |
+          pip install -q "huggingface_hub[cli]"
+          huggingface-cli upload "$HF_REPO" . . --repo-type dataset \
+            --include "data/*" "README.md" "datapackage.json" "CITATION.cff" "LICENSE.md" \
+            --commit-message "Data update $(date -u +%Y-%m-%d)"
+
+      - name: Mirror to Kaggle
+        if: steps.release.outputs.changed == 'true' && env.KAGGLE_KEY != ''
+        run: |
+          pip install -q kaggle
+          cp dataset-metadata.json data/
+          kaggle datasets version -p data -m "Data update $(date -u +%Y-%m-%d)" \
+            || kaggle datasets create -p data
