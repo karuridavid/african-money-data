@@ -11,10 +11,10 @@
       "period": "month",
       "verifiedAt": "2026-09-24",
       "updatedAt": "2026-11-10",
-      "url": "https://swiftpesa.co.ke/calculator/kenya-paye-calculator/",
-      "api": "https://swiftpesa.co.ke/api/open/v1/calculators/kenya-paye-calculator/",
-      "calculate": "https://swiftpesa.co.ke/api/open/v1/calculators/kenya-paye-calculator/calculate/",
-      "checkedDaysAgo": 63,
+      "url": "https://mulabase.com/calculator/kenya-paye-calculator/",
+      "api": "https://mulabase.com/api/open/v1/calculators/kenya-paye-calculator/",
+      "calculate": "https://mulabase.com/api/open/v1/calculators/kenya-paye-calculator/calculate/",
+      "checkedDaysAgo": 65,
       "caveat": "Assumes all pay is cash salary and you have no other reliefs (such as insurance relief or pension contributions above NSSF). NSSF is 6% of pay up to the upper earnings limit of KES 108,000 (from February 2026), so the most you pay is KES 6,480. SHIF and the housing levy have been deductible before PAYE since 27 December 2024.",
       "sources": [
         {
@@ -138,10 +138,10 @@
       "period": null,
       "verifiedAt": "2026-09-24",
       "updatedAt": "2026-11-10",
-      "url": "https://swiftpesa.co.ke/calculator/mpesa-charges-calculator/",
-      "api": "https://swiftpesa.co.ke/api/open/v1/calculators/mpesa-charges-calculator/",
-      "calculate": "https://swiftpesa.co.ke/api/open/v1/calculators/mpesa-charges-calculator/calculate/",
-      "checkedDaysAgo": 63,
+      "url": "https://mulabase.com/calculator/mpesa-charges-calculator/",
+      "api": "https://mulabase.com/api/open/v1/calculators/mpesa-charges-calculator/",
+      "calculate": "https://mulabase.com/api/open/v1/calculators/mpesa-charges-calculator/calculate/",
+      "checkedDaysAgo": 65,
       "caveat": "Customer charges from Safaricom's consumer tariff, checked September 2026. Deposits, registration, buying airtime, balance enquiries and PIN changes are free. Paying a Buy Goods till is free for the customer. The maximum per transaction is KES 250,000.",
       "sources": [
         {
@@ -329,10 +329,10 @@
       "period": "year",
       "verifiedAt": "2026-10-13",
       "updatedAt": "2026-11-10",
-      "url": "https://swiftpesa.co.ke/calculator/nigeria-paye-tax-calculator/",
-      "api": "https://swiftpesa.co.ke/api/open/v1/calculators/nigeria-paye-tax-calculator/",
-      "calculate": "https://swiftpesa.co.ke/api/open/v1/calculators/nigeria-paye-tax-calculator/calculate/",
-      "checkedDaysAgo": 44,
+      "url": "https://mulabase.com/calculator/nigeria-paye-tax-calculator/",
+      "api": "https://mulabase.com/api/open/v1/calculators/nigeria-paye-tax-calculator/",
+      "calculate": "https://mulabase.com/api/open/v1/calculators/nigeria-paye-tax-calculator/calculate/",
+      "checkedDaysAgo": 47,
       "caveat": "Bands from the Fourth Schedule of the Nigeria Tax Act 2025, effective 1 January 2026, checked against PwC's Nigeria tax summary (reviewed 29 May 2026). The minimum-wage PAYE exemption is pegged to the national minimum wage, ₦70,000 a month as of October 2026 — it moves if the minimum wage changes. NHF contributions are voluntary for private-sector employees but remain deductible when made; NHIS contributions are also deductible but aren't included here.",
       "sources": [
         {
@@ -491,10 +491,10 @@
       "period": null,
       "verifiedAt": "2026-10-20",
       "updatedAt": "2026-11-10",
-      "url": "https://swiftpesa.co.ke/calculator/pesalink-charges-calculator/",
-      "api": "https://swiftpesa.co.ke/api/open/v1/calculators/pesalink-charges-calculator/",
-      "calculate": "https://swiftpesa.co.ke/api/open/v1/calculators/pesalink-charges-calculator/calculate/",
-      "checkedDaysAgo": 37,
+      "url": "https://mulabase.com/calculator/pesalink-charges-calculator/",
+      "api": "https://mulabase.com/api/open/v1/calculators/pesalink-charges-calculator/",
+      "calculate": "https://mulabase.com/api/open/v1/calculators/pesalink-charges-calculator/calculate/",
+      "checkedDaysAgo": 39,
       "caveat": "Fees for the sending bank's app, internet banking and USSD, checked 19 October 2026 against each bank's published tariff or announcement. Receiving money by PesaLink is free. Banks quote most fees before the 15% excise duty on money transfer charges, so the calculator adds it. Reports say the flat KES 20 applies to transfers between participating institutions; if the receiving bank isn't on the scheme, your bank may charge its older rate. Your app shows the exact fee before you confirm. Branch (over-the-counter) transfers cost more.",
       "sources": [
         {
@@ -939,10 +939,10 @@
       "period": null,
       "verifiedAt": "2026-11-09",
       "updatedAt": "2026-11-09",
-      "url": "https://swiftpesa.co.ke/calculator/compound-interest-calculator/",
-      "api": "https://swiftpesa.co.ke/api/open/v1/calculators/compound-interest-calculator/",
-      "calculate": "https://swiftpesa.co.ke/api/open/v1/calculators/compound-interest-calculator/calculate/",
-      "checkedDaysAgo": 17,
+      "url": "https://mulabase.com/calculator/compound-interest-calculator/",
+      "api": "https://mulabase.com/api/open/v1/calculators/compound-interest-calculator/",
+      "calculate": "https://mulabase.com/api/open/v1/calculators/compound-interest-calculator/calculate/",
+      "checkedDaysAgo": 20,
       "caveat": "Interest is compounded monthly and top-ups are added at the end of each month. No tax is deducted; if your savings product withholds tax on interest (for example 15% on money market funds in Kenya), use the money market fund calculator instead.",
       "sources": [
         {
@@ -1011,10 +1011,10 @@
       "period": "year",
       "verifiedAt": "2026-09-27",
       "updatedAt": "2026-11-10",
-      "url": "https://swiftpesa.co.ke/calculator/south-africa-income-tax-calculator/",
-      "api": "https://swiftpesa.co.ke/api/open/v1/calculators/south-africa-income-tax-calculator/",
-      "calculate": "https://swiftpesa.co.ke/api/open/v1/calculators/south-africa-income-tax-calculator/calculate/",
-      "checkedDaysAgo": 60,
+      "url": "https://mulabase.com/calculator/south-africa-income-tax-calculator/",
+      "api": "https://mulabase.com/api/open/v1/calculators/south-africa-income-tax-calculator/",
+      "calculate": "https://mulabase.com/api/open/v1/calculators/south-africa-income-tax-calculator/calculate/",
+      "checkedDaysAgo": 62,
       "caveat": "Assumes you're under 65 and claim only the primary rebate, with no medical scheme fees credit, retirement annuity contributions or other allowances. Taxpayers 65 to 74 get an extra R9,765 secondary rebate, and those 75 and older a further R3,249 tertiary rebate, on top of the primary rebate — both lower the tax payable, not the UIF. UIF is 1% of gross remuneration up to the R17,712-a-month (R212,544-a-year) ceiling, unchanged since 1 June 2021, so the most you pay is R177.12 a month; your employer matches it separately and it isn't deducted from your taxable income.",
       "sources": [
         {
@@ -1121,10 +1121,10 @@
       "period": null,
       "verifiedAt": "2026-10-29",
       "updatedAt": "2026-11-10",
-      "url": "https://swiftpesa.co.ke/calculator/ecocash-charges-calculator/",
-      "api": "https://swiftpesa.co.ke/api/open/v1/calculators/ecocash-charges-calculator/",
-      "calculate": "https://swiftpesa.co.ke/api/open/v1/calculators/ecocash-charges-calculator/calculate/",
-      "checkedDaysAgo": 28,
+      "url": "https://mulabase.com/calculator/ecocash-charges-calculator/",
+      "api": "https://mulabase.com/api/open/v1/calculators/ecocash-charges-calculator/",
+      "calculate": "https://mulabase.com/api/open/v1/calculators/ecocash-charges-calculator/calculate/",
+      "checkedDaysAgo": 30,
       "caveat": "USD wallet fees from EcoCash's official tariff, checked October 2026. Send and merchant fees include the 2% IMTT tax; cash-outs and wallet-to-bank carry no IMTT. Sends and payments of US$5 or less are free. Cash-outs of money from abroad through EcoCash's diaspora partners are free up to US$5,000. The published USD tariff stops at US$500.",
       "sources": [
         {
@@ -1251,10 +1251,10 @@
       "period": null,
       "verifiedAt": "2026-09-25",
       "updatedAt": "2026-11-10",
-      "url": "https://swiftpesa.co.ke/calculator/kenya-sacco-dividends-calculator/",
-      "api": "https://swiftpesa.co.ke/api/open/v1/calculators/kenya-sacco-dividends-calculator/",
-      "calculate": "https://swiftpesa.co.ke/api/open/v1/calculators/kenya-sacco-dividends-calculator/calculate/",
-      "checkedDaysAgo": 62,
+      "url": "https://mulabase.com/calculator/kenya-sacco-dividends-calculator/",
+      "api": "https://mulabase.com/api/open/v1/calculators/kenya-sacco-dividends-calculator/",
+      "calculate": "https://mulabase.com/api/open/v1/calculators/kenya-sacco-dividends-calculator/calculate/",
+      "checkedDaysAgo": 64,
       "caveat": "Rates are FY2025 (year ended 31 December 2025) figures declared at each SACCO's 2026 AGM or Annual Delegates Meeting, checked in September 2026. SACCOs re-declare rates every year, so re-check before relying on this for a big decision. Net figures assume the standard 5% withholding tax SACCOs deduct at source under Section 35(3)(d) and the Third Schedule of the Income Tax Act; some SACCOs apply this only to the share dividend and pay deposit interest gross, so your own dividend advice note may show a slightly different net figure.",
       "sources": [
         {
@@ -1411,10 +1411,10 @@
       "period": "month",
       "verifiedAt": "2026-11-09",
       "updatedAt": "2026-11-10",
-      "url": "https://swiftpesa.co.ke/calculator/zambia-paye-calculator/",
-      "api": "https://swiftpesa.co.ke/api/open/v1/calculators/zambia-paye-calculator/",
-      "calculate": "https://swiftpesa.co.ke/api/open/v1/calculators/zambia-paye-calculator/calculate/",
-      "checkedDaysAgo": 17,
+      "url": "https://mulabase.com/calculator/zambia-paye-calculator/",
+      "api": "https://mulabase.com/api/open/v1/calculators/zambia-paye-calculator/",
+      "calculate": "https://mulabase.com/api/open/v1/calculators/zambia-paye-calculator/calculate/",
+      "checkedDaysAgo": 20,
       "caveat": "ZRA PAYE bands for 2026 (first K5,100 a month tax-free). Assumes your whole salary is basic pay.",
       "sources": [
         {
@@ -1507,10 +1507,10 @@
       "period": null,
       "verifiedAt": "2026-10-29",
       "updatedAt": "2026-11-10",
-      "url": "https://swiftpesa.co.ke/calculator/airtel-money-charges-calculator-zambia/",
-      "api": "https://swiftpesa.co.ke/api/open/v1/calculators/airtel-money-charges-calculator-zambia/",
-      "calculate": "https://swiftpesa.co.ke/api/open/v1/calculators/airtel-money-charges-calculator-zambia/calculate/",
-      "checkedDaysAgo": 28,
+      "url": "https://mulabase.com/calculator/airtel-money-charges-calculator-zambia/",
+      "api": "https://mulabase.com/api/open/v1/calculators/airtel-money-charges-calculator-zambia/",
+      "calculate": "https://mulabase.com/api/open/v1/calculators/airtel-money-charges-calculator-zambia/calculate/",
+      "checkedDaysAgo": 30,
       "caveat": "Airtel Money fees from Airtel Zambia's January 2026 tariff guide, still current in October 2026. Send fees include the government mobile money levy; withdrawals and wallet-to-bank carry no levy. MTN doesn't publish its MoMo tariff, so MTN withdrawal fees are as reported by independent trackers: check the confirmation screen. The most you can move in one transaction is K10,000.",
       "sources": [
         {
@@ -1663,10 +1663,10 @@
       "period": "month",
       "verifiedAt": "2026-11-09",
       "updatedAt": "2026-11-10",
-      "url": "https://swiftpesa.co.ke/calculator/malawi-paye-calculator/",
-      "api": "https://swiftpesa.co.ke/api/open/v1/calculators/malawi-paye-calculator/",
-      "calculate": "https://swiftpesa.co.ke/api/open/v1/calculators/malawi-paye-calculator/calculate/",
-      "checkedDaysAgo": 17,
+      "url": "https://mulabase.com/calculator/malawi-paye-calculator/",
+      "api": "https://mulabase.com/api/open/v1/calculators/malawi-paye-calculator/",
+      "calculate": "https://mulabase.com/api/open/v1/calculators/malawi-paye-calculator/calculate/",
+      "checkedDaysAgo": 20,
       "caveat": "MRA PAYE bands in force since January 2026: MK170,000 a month tax-free, then 30%, 35% and 40%.",
       "sources": [
         {
@@ -1763,10 +1763,10 @@
       "period": null,
       "verifiedAt": "2026-10-29",
       "updatedAt": "2026-11-10",
-      "url": "https://swiftpesa.co.ke/calculator/orange-money-myzaka-charges-calculator/",
-      "api": "https://swiftpesa.co.ke/api/open/v1/calculators/orange-money-myzaka-charges-calculator/",
-      "calculate": "https://swiftpesa.co.ke/api/open/v1/calculators/orange-money-myzaka-charges-calculator/calculate/",
-      "checkedDaysAgo": 28,
+      "url": "https://mulabase.com/calculator/orange-money-myzaka-charges-calculator/",
+      "api": "https://mulabase.com/api/open/v1/calculators/orange-money-myzaka-charges-calculator/",
+      "calculate": "https://mulabase.com/api/open/v1/calculators/orange-money-myzaka-charges-calculator/calculate/",
+      "checkedDaysAgo": 30,
       "caveat": "Orange Money fees from Orange Botswana's tariff simulator; MyZaka fees from Mascom's published tariffs (VAT included), checked October 2026. When you send to someone without the service, they collect the cash with a code; MyZaka recipients withdraw free. Smega (BTC) isn't included because BTC doesn't publish a full tariff.",
       "sources": [
         {
@@ -1991,10 +1991,10 @@
       "period": "month",
       "verifiedAt": "2026-11-09",
       "updatedAt": "2026-11-10",
-      "url": "https://swiftpesa.co.ke/calculator/zimbabwe-paye-calculator/",
-      "api": "https://swiftpesa.co.ke/api/open/v1/calculators/zimbabwe-paye-calculator/",
-      "calculate": "https://swiftpesa.co.ke/api/open/v1/calculators/zimbabwe-paye-calculator/calculate/",
-      "checkedDaysAgo": 17,
+      "url": "https://mulabase.com/calculator/zimbabwe-paye-calculator/",
+      "api": "https://mulabase.com/api/open/v1/calculators/zimbabwe-paye-calculator/",
+      "calculate": "https://mulabase.com/api/open/v1/calculators/zimbabwe-paye-calculator/calculate/",
+      "checkedDaysAgo": 20,
       "caveat": "ZIMRA USD PAYE tables (2025 tables, still applied in 2026). The tax shown includes the 3% AIDS levy. NSSA contributions are not included.",
       "sources": [
         {
@@ -2078,10 +2078,10 @@
       "period": "month",
       "verifiedAt": "2026-11-09",
       "updatedAt": "2026-11-10",
-      "url": "https://swiftpesa.co.ke/calculator/botswana-paye-calculator/",
-      "api": "https://swiftpesa.co.ke/api/open/v1/calculators/botswana-paye-calculator/",
-      "calculate": "https://swiftpesa.co.ke/api/open/v1/calculators/botswana-paye-calculator/calculate/",
-      "checkedDaysAgo": 17,
+      "url": "https://mulabase.com/calculator/botswana-paye-calculator/",
+      "api": "https://mulabase.com/api/open/v1/calculators/botswana-paye-calculator/",
+      "calculate": "https://mulabase.com/api/open/v1/calculators/botswana-paye-calculator/calculate/",
+      "checkedDaysAgo": 20,
       "caveat": "BURS resident individual bands, with the 27.5% top band above P400,000 a year from July 2026.",
       "sources": [
         {
@@ -2161,10 +2161,10 @@
       "period": null,
       "verifiedAt": "2026-10-29",
       "updatedAt": "2026-11-10",
-      "url": "https://swiftpesa.co.ke/calculator/mpesa-ecocash-charges-calculator-lesotho/",
-      "api": "https://swiftpesa.co.ke/api/open/v1/calculators/mpesa-ecocash-charges-calculator-lesotho/",
-      "calculate": "https://swiftpesa.co.ke/api/open/v1/calculators/mpesa-ecocash-charges-calculator-lesotho/calculate/",
-      "checkedDaysAgo": 28,
+      "url": "https://mulabase.com/calculator/mpesa-ecocash-charges-calculator-lesotho/",
+      "api": "https://mulabase.com/api/open/v1/calculators/mpesa-ecocash-charges-calculator-lesotho/",
+      "calculate": "https://mulabase.com/api/open/v1/calculators/mpesa-ecocash-charges-calculator-lesotho/calculate/",
+      "checkedDaysAgo": 30,
       "caveat": "M-Pesa fees from Vodacom Lesotho's published M-Pesa fees for registered users; EcoCash fees from Econet Telecom Lesotho's price list (updated May 2026); both checked October 2026. Above M5,000, M-Pesa charges a percentage of the amount. EcoCash's list stops at M20,000. Sending to someone outside the registered-user tariff costs more on M-Pesa; the confirmation screen shows the exact fee before you enter your PIN.",
       "sources": [
         {
@@ -2431,10 +2431,10 @@
       "period": "month",
       "verifiedAt": "2026-11-09",
       "updatedAt": "2026-11-10",
-      "url": "https://swiftpesa.co.ke/calculator/namibia-paye-calculator/",
-      "api": "https://swiftpesa.co.ke/api/open/v1/calculators/namibia-paye-calculator/",
-      "calculate": "https://swiftpesa.co.ke/api/open/v1/calculators/namibia-paye-calculator/calculate/",
-      "checkedDaysAgo": 17,
+      "url": "https://mulabase.com/calculator/namibia-paye-calculator/",
+      "api": "https://mulabase.com/api/open/v1/calculators/namibia-paye-calculator/",
+      "calculate": "https://mulabase.com/api/open/v1/calculators/namibia-paye-calculator/calculate/",
+      "checkedDaysAgo": 20,
       "caveat": "NamRA 2026/27 brackets (first N$100,000 a year tax-free). Social Security uses the September 2026 ceiling.",
       "sources": [
         {
@@ -2556,10 +2556,10 @@
       "period": "month",
       "verifiedAt": "2026-11-09",
       "updatedAt": "2026-11-10",
-      "url": "https://swiftpesa.co.ke/calculator/lesotho-paye-calculator/",
-      "api": "https://swiftpesa.co.ke/api/open/v1/calculators/lesotho-paye-calculator/",
-      "calculate": "https://swiftpesa.co.ke/api/open/v1/calculators/lesotho-paye-calculator/calculate/",
-      "checkedDaysAgo": 17,
+      "url": "https://mulabase.com/calculator/lesotho-paye-calculator/",
+      "api": "https://mulabase.com/api/open/v1/calculators/lesotho-paye-calculator/",
+      "calculate": "https://mulabase.com/api/open/v1/calculators/lesotho-paye-calculator/calculate/",
+      "checkedDaysAgo": 20,
       "caveat": "2026/27 Lesotho bands and credit (Legal Notice No. 24 of 2026). Anyone earning M5,100 a month or less pays no PAYE.",
       "sources": [
         {
@@ -2629,10 +2629,10 @@
       "period": null,
       "verifiedAt": "2026-11-03",
       "updatedAt": "2026-11-10",
-      "url": "https://swiftpesa.co.ke/calculator/ghana-momo-charges-calculator/",
-      "api": "https://swiftpesa.co.ke/api/open/v1/calculators/ghana-momo-charges-calculator/",
-      "calculate": "https://swiftpesa.co.ke/api/open/v1/calculators/ghana-momo-charges-calculator/calculate/",
-      "checkedDaysAgo": 23,
+      "url": "https://mulabase.com/calculator/ghana-momo-charges-calculator/",
+      "api": "https://mulabase.com/api/open/v1/calculators/ghana-momo-charges-calculator/",
+      "calculate": "https://mulabase.com/api/open/v1/calculators/ghana-momo-charges-calculator/calculate/",
+      "checkedDaysAgo": 26,
       "caveat": "Customer cash-out fees from MTN Ghana's official fee table, last updated 7 October 2026 and checked November 2026. Sending to another MoMo user, cashing in, and registering a wallet are free. The 1% E-Levy no longer applies, scrapped since 2 April 2025.",
       "sources": [
         {
@@ -2723,10 +2723,10 @@
       "period": "month",
       "verifiedAt": "2026-10-07",
       "updatedAt": "2026-11-10",
-      "url": "https://swiftpesa.co.ke/calculator/ghana-paye-calculator/",
-      "api": "https://swiftpesa.co.ke/api/open/v1/calculators/ghana-paye-calculator/",
-      "calculate": "https://swiftpesa.co.ke/api/open/v1/calculators/ghana-paye-calculator/calculate/",
-      "checkedDaysAgo": 50,
+      "url": "https://mulabase.com/calculator/ghana-paye-calculator/",
+      "api": "https://mulabase.com/api/open/v1/calculators/ghana-paye-calculator/",
+      "calculate": "https://mulabase.com/api/open/v1/calculators/ghana-paye-calculator/calculate/",
+      "checkedDaysAgo": 52,
       "caveat": "Monthly PAYE bands under the Income Tax (Amendment) Act, 2026 (Act 1178), which the Ghana Revenue Authority (GRA) confirmed took effect on 1 September 2026. Your 5.5% employee SSNIT contribution comes off your basic salary before PAYE is worked out; your employer adds a further 13% (18.5% combined), capped at the 2026 maximum insurable earnings of GH₵69,000 a month. Non-resident employees pay a flat 25% on chargeable income instead of these bands.",
       "sources": [
         {
@@ -2827,10 +2827,10 @@
       "period": null,
       "verifiedAt": "2026-10-10",
       "updatedAt": "2026-11-10",
-      "url": "https://swiftpesa.co.ke/calculator/kenya-money-market-fund-calculator/",
-      "api": "https://swiftpesa.co.ke/api/open/v1/calculators/kenya-money-market-fund-calculator/",
-      "calculate": "https://swiftpesa.co.ke/api/open/v1/calculators/kenya-money-market-fund-calculator/calculate/",
-      "checkedDaysAgo": 47,
+      "url": "https://mulabase.com/calculator/kenya-money-market-fund-calculator/",
+      "api": "https://mulabase.com/api/open/v1/calculators/kenya-money-market-fund-calculator/",
+      "calculate": "https://mulabase.com/api/open/v1/calculators/kenya-money-market-fund-calculator/calculate/",
+      "checkedDaysAgo": 49,
       "caveat": "Rates are each fund's own published current gross return (CIC: trailing 1-year return; Cytonn: August 2026 annualised return; NCBA: average daily yield) and move with Treasury bill yields, often weekly. The 15% withholding tax is deducted automatically and is final for resident individuals. Minimums and top-ups differ by fund - check the manager's site before investing.",
       "sources": [
         {
@@ -2935,10 +2935,10 @@
       "period": null,
       "verifiedAt": "2026-10-26",
       "updatedAt": "2026-11-10",
-      "url": "https://swiftpesa.co.ke/calculator/south-africa-personal-loan-calculator/",
-      "api": "https://swiftpesa.co.ke/api/open/v1/calculators/south-africa-personal-loan-calculator/",
-      "calculate": "https://swiftpesa.co.ke/api/open/v1/calculators/south-africa-personal-loan-calculator/calculate/",
-      "checkedDaysAgo": 31,
+      "url": "https://mulabase.com/calculator/south-africa-personal-loan-calculator/",
+      "api": "https://mulabase.com/api/open/v1/calculators/south-africa-personal-loan-calculator/",
+      "calculate": "https://mulabase.com/api/open/v1/calculators/south-africa-personal-loan-calculator/calculate/",
+      "checkedDaysAgo": 34,
       "caveat": "Repayments use the reducing-balance method, where interest is charged only on what you still owe. Figures don't include the National Credit Act's monthly service fee (up to R69 including VAT), which lenders add to every instalment on top of this repayment.",
       "sources": [
         {
@@ -3017,10 +3017,10 @@
       "period": "month",
       "verifiedAt": "2026-10-03",
       "updatedAt": "2026-11-10",
-      "url": "https://swiftpesa.co.ke/calculator/tanzania-paye-calculator/",
-      "api": "https://swiftpesa.co.ke/api/open/v1/calculators/tanzania-paye-calculator/",
-      "calculate": "https://swiftpesa.co.ke/api/open/v1/calculators/tanzania-paye-calculator/calculate/",
-      "checkedDaysAgo": 54,
+      "url": "https://mulabase.com/calculator/tanzania-paye-calculator/",
+      "api": "https://mulabase.com/api/open/v1/calculators/tanzania-paye-calculator/",
+      "calculate": "https://mulabase.com/api/open/v1/calculators/tanzania-paye-calculator/calculate/",
+      "checkedDaysAgo": 56,
       "caveat": "Monthly PAYE bands under the Income Tax Act Cap 332, with effect from 1 July 2021 and confirmed unchanged for 2026/2027 by TRA's own rate table. Employee NSSF (10%) is deducted before PAYE. Employers pay a matching 10% NSSF plus, with 10+ Mainland staff, a 3.5% Skills Development Levy — neither comes out of your pay.",
       "sources": [
         {
@@ -3112,11 +3112,11 @@
       "period": null,
       "verifiedAt": "2026-10-24",
       "updatedAt": "2026-11-10",
-      "url": "https://swiftpesa.co.ke/calculator/uganda-mobile-money-charges-calculator/",
-      "api": "https://swiftpesa.co.ke/api/open/v1/calculators/uganda-mobile-money-charges-calculator/",
-      "calculate": "https://swiftpesa.co.ke/api/open/v1/calculators/uganda-mobile-money-charges-calculator/calculate/",
-      "checkedDaysAgo": 33,
-      "caveat": "MTN figures are from MTN Uganda's own tariff page (mtn.co.ug/tariffs/mobile-money-tariffs), updated 8 October 2026 and checked 24 October 2026. Airtel withdrawal figures are cross-checked against MomoCalc's Uganda tariff tracker (verified against the operator in June 2026) and match SwiftPesa's own September 2026 MTN/Airtel comparison at every overlapping tier. Airtel's send fee for UGX 15,001–60,000 is shown at the single rate Airtel publishes for that wider band, since Airtel doesn't break it down further. The 0.5% withdrawal tax applies only to cash withdrawals (agent, ATM or bank counter), not to sends, bill payments or bank transfers, and is shown here at the top of each band. Minimum transaction UGX 500, maximum single transaction UGX 5,000,000 on both networks.",
+      "url": "https://mulabase.com/calculator/uganda-mobile-money-charges-calculator/",
+      "api": "https://mulabase.com/api/open/v1/calculators/uganda-mobile-money-charges-calculator/",
+      "calculate": "https://mulabase.com/api/open/v1/calculators/uganda-mobile-money-charges-calculator/calculate/",
+      "checkedDaysAgo": 36,
+      "caveat": "MTN figures are from MTN Uganda's own tariff page (mtn.co.ug/tariffs/mobile-money-tariffs), updated 8 October 2026 and checked 24 October 2026. Airtel withdrawal figures are cross-checked against MomoCalc's Uganda tariff tracker (verified against the operator in June 2026) and match Mulabase's own September 2026 MTN/Airtel comparison at every overlapping tier. Airtel's send fee for UGX 15,001–60,000 is shown at the single rate Airtel publishes for that wider band, since Airtel doesn't break it down further. The 0.5% withdrawal tax applies only to cash withdrawals (agent, ATM or bank counter), not to sends, bill payments or bank transfers, and is shown here at the top of each band. Minimum transaction UGX 500, maximum single transaction UGX 5,000,000 on both networks.",
       "sources": [
         {
           "name": "MTN Uganda: Mobile Money Tariffs",
@@ -3131,8 +3131,8 @@
           "url": "https://allafrica.com/stories/202604150126.html"
         },
         {
-          "name": "SwiftPesa: MTN MoMo and Airtel Money Charges in Uganda 2026",
-          "url": "https://swiftpesa.co.ke/mtn-airtel-money-charges-uganda/"
+          "name": "Mulabase: MTN MoMo and Airtel Money Charges in Uganda 2026",
+          "url": "https://mulabase.com/mtn-airtel-money-charges-uganda/"
         }
       ],
       "inputs": [
@@ -3316,7 +3316,7 @@
           }
         ],
         "currency": "UGX",
-        "footnote": "MTN figures are from MTN Uganda's own tariff page (mtn.co.ug/tariffs/mobile-money-tariffs), updated 8 October 2026 and checked 24 October 2026. Airtel withdrawal figures are cross-checked against MomoCalc's Uganda tariff tracker (verified against the operator in June 2026) and match SwiftPesa's own September 2026 MTN/Airtel comparison at every overlapping tier. Airtel's send fee for UGX 15,001–60,000 is shown at the single rate Airtel publishes for that wider band, since Airtel doesn't break it down further. The 0.5% withdrawal tax applies only to cash withdrawals (agent, ATM or bank counter), not to sends, bill payments or bank transfers, and is shown here at the top of each band. Minimum transaction UGX 500, maximum single transaction UGX 5,000,000 on both networks.",
+        "footnote": "MTN figures are from MTN Uganda's own tariff page (mtn.co.ug/tariffs/mobile-money-tariffs), updated 8 October 2026 and checked 24 October 2026. Airtel withdrawal figures are cross-checked against MomoCalc's Uganda tariff tracker (verified against the operator in June 2026) and match Mulabase's own September 2026 MTN/Airtel comparison at every overlapping tier. Airtel's send fee for UGX 15,001–60,000 is shown at the single rate Airtel publishes for that wider band, since Airtel doesn't break it down further. The 0.5% withdrawal tax applies only to cash withdrawals (agent, ATM or bank counter), not to sends, bill payments or bank transfers, and is shown here at the top of each band. Minimum transaction UGX 500, maximum single transaction UGX 5,000,000 on both networks.",
         "defaultAmount": 60000
       }
     },
@@ -3331,10 +3331,10 @@
       "period": "month",
       "verifiedAt": "2026-10-05",
       "updatedAt": "2026-11-10",
-      "url": "https://swiftpesa.co.ke/calculator/uganda-paye-calculator/",
-      "api": "https://swiftpesa.co.ke/api/open/v1/calculators/uganda-paye-calculator/",
-      "calculate": "https://swiftpesa.co.ke/api/open/v1/calculators/uganda-paye-calculator/calculate/",
-      "checkedDaysAgo": 52,
+      "url": "https://mulabase.com/calculator/uganda-paye-calculator/",
+      "api": "https://mulabase.com/api/open/v1/calculators/uganda-paye-calculator/",
+      "calculate": "https://mulabase.com/api/open/v1/calculators/uganda-paye-calculator/calculate/",
+      "checkedDaysAgo": 54,
       "caveat": "Monthly PAYE bands under the Income Tax (Amendment) Act 2026, in force since 1 July 2026, as published by the Uganda Revenue Authority (URA). Employee NSSF (5%) is not deductible before PAYE — URA taxes your full gross pay. Employers add a matching 10% NSSF, 15% combined, with no salary cap and no small-employer exemption.",
       "sources": [
         {
@@ -3426,10 +3426,10 @@
       "period": "month",
       "verifiedAt": "2026-10-17",
       "updatedAt": "2026-11-10",
-      "url": "https://swiftpesa.co.ke/calculator/nssf-calculator-kenya/",
-      "api": "https://swiftpesa.co.ke/api/open/v1/calculators/nssf-calculator-kenya/",
-      "calculate": "https://swiftpesa.co.ke/api/open/v1/calculators/nssf-calculator-kenya/calculate/",
-      "checkedDaysAgo": 40,
+      "url": "https://mulabase.com/calculator/nssf-calculator-kenya/",
+      "api": "https://mulabase.com/api/open/v1/calculators/nssf-calculator-kenya/",
+      "calculate": "https://mulabase.com/api/open/v1/calculators/nssf-calculator-kenya/calculate/",
+      "checkedDaysAgo": 43,
       "caveat": "Shows your employee-side NSSF deduction only. Your employer pays a matching amount on top of your salary — 6% on each tier, the same as you — which is not deducted from your pay so isn't shown as a reduction here. Figures are the Year 4 (2026) rates effective 1 February 2026: 6% up to the KES 9,000 lower earnings limit (Tier I) and 6% from KES 9,000 to the KES 108,000 upper earnings limit (Tier II). This tool doesn't calculate PAYE, SHIF or the housing levy — use the Kenya PAYE calculator for your full take-home pay.",
       "sources": [
         {
@@ -3529,10 +3529,10 @@
       "period": null,
       "verifiedAt": "2026-10-15",
       "updatedAt": "2026-11-10",
-      "url": "https://swiftpesa.co.ke/calculator/south-africa-home-loan-calculator/",
-      "api": "https://swiftpesa.co.ke/api/open/v1/calculators/south-africa-home-loan-calculator/",
-      "calculate": "https://swiftpesa.co.ke/api/open/v1/calculators/south-africa-home-loan-calculator/calculate/",
-      "checkedDaysAgo": 42,
+      "url": "https://mulabase.com/calculator/south-africa-home-loan-calculator/",
+      "api": "https://mulabase.com/api/open/v1/calculators/south-africa-home-loan-calculator/",
+      "calculate": "https://mulabase.com/api/open/v1/calculators/south-africa-home-loan-calculator/calculate/",
+      "checkedDaysAgo": 45,
       "caveat": "Repayments use the reducing-balance method banks use for home loans. Figures exclude life and building insurance premiums, bond registration and transfer costs, and any bank valuation fee, which are separate costs on top of your monthly repayment.",
       "sources": [
         {
@@ -3607,10 +3607,10 @@
       "period": null,
       "verifiedAt": "2026-11-09",
       "updatedAt": "2026-11-10",
-      "url": "https://swiftpesa.co.ke/calculator/tanzania-mobile-money-charges-calculator/",
-      "api": "https://swiftpesa.co.ke/api/open/v1/calculators/tanzania-mobile-money-charges-calculator/",
-      "calculate": "https://swiftpesa.co.ke/api/open/v1/calculators/tanzania-mobile-money-charges-calculator/calculate/",
-      "checkedDaysAgo": 17,
+      "url": "https://mulabase.com/calculator/tanzania-mobile-money-charges-calculator/",
+      "api": "https://mulabase.com/api/open/v1/calculators/tanzania-mobile-money-charges-calculator/",
+      "calculate": "https://mulabase.com/api/open/v1/calculators/tanzania-mobile-money-charges-calculator/calculate/",
+      "checkedDaysAgo": 19,
       "caveat": "Sending fees are Vodacom M-Pesa's, Mixx by Yas's and HaloPesa's own published customer tariffs (M-Pesa and Mixx checked October 2026, HaloPesa's tariff dated 31 October 2026). Cash-out figures are the total you pay: the provider's fee plus the government mobile money levy. M-Pesa and Mixx by Yas charge the same total in every band we checked; HaloPesa charges less. HaloPesa lists no cash-out fee below TZS 1,000. Airtel Money Tanzania isn't included: it doesn't publish a public tariff table, so check the fee its *150*60# menu shows before you confirm. The top band (over TZS 3,000,000) is shown up to TZS 10,000,000, the per-transaction cap for a fully verified (Tier 3) M-Pesa wallet; receiving money is always free.",
       "sources": [
         {
@@ -4091,10 +4091,10 @@
       "period": null,
       "verifiedAt": "2026-11-05",
       "updatedAt": "2026-11-10",
-      "url": "https://swiftpesa.co.ke/calculator/uganda-mobile-money-agent-commission-calculator/",
-      "api": "https://swiftpesa.co.ke/api/open/v1/calculators/uganda-mobile-money-agent-commission-calculator/",
-      "calculate": "https://swiftpesa.co.ke/api/open/v1/calculators/uganda-mobile-money-agent-commission-calculator/calculate/",
-      "checkedDaysAgo": 21,
+      "url": "https://mulabase.com/calculator/uganda-mobile-money-agent-commission-calculator/",
+      "api": "https://mulabase.com/api/open/v1/calculators/uganda-mobile-money-agent-commission-calculator/",
+      "calculate": "https://mulabase.com/api/open/v1/calculators/uganda-mobile-money-agent-commission-calculator/calculate/",
+      "checkedDaysAgo": 24,
       "caveat": "MTN Uganda figures are from MTN's own agent page (mtn.co.ug/momo/agent/), checked November 2026. The UGX 500-2,500 deposit band pays 4% of the amount; every other band pays the flat UGX figure shown. These are MTN's gross published commission, before the 10% final withholding tax on agent commissions that applies from 1 July 2026 under the Income Tax (Amendment) Act, 2026. Airtel hasn't published a 2026 agent commission schedule we could verify anywhere, so it isn't shown here; ask for Airtel's current written commission sheet at a shop.",
       "sources": [
         {
@@ -4257,10 +4257,10 @@
       "period": null,
       "verifiedAt": "2026-10-27",
       "updatedAt": "2026-11-10",
-      "url": "https://swiftpesa.co.ke/calculator/kenya-mortgage-loan-calculator/",
-      "api": "https://swiftpesa.co.ke/api/open/v1/calculators/kenya-mortgage-loan-calculator/",
-      "calculate": "https://swiftpesa.co.ke/api/open/v1/calculators/kenya-mortgage-loan-calculator/calculate/",
-      "checkedDaysAgo": 30,
+      "url": "https://mulabase.com/calculator/kenya-mortgage-loan-calculator/",
+      "api": "https://mulabase.com/api/open/v1/calculators/kenya-mortgage-loan-calculator/",
+      "calculate": "https://mulabase.com/api/open/v1/calculators/kenya-mortgage-loan-calculator/calculate/",
+      "checkedDaysAgo": 32,
       "caveat": "Repayments use the reducing-balance method Kenyan banks use for mortgages. Figures exclude stamp duty on the charge, legal and valuation fees, and mortgage protection and building insurance, which are separate costs on top of your monthly repayment and vary by bank.",
       "sources": [
         {
@@ -4334,13 +4334,13 @@
       "url": "https://creativecommons.org/licenses/by/4.0/"
     },
     "credit": {
-      "text": "Source: SwiftPesa (https://swiftpesa.co.ke/developers/)",
-      "html": "Source: <a href=\"https://swiftpesa.co.ke/developers/\">SwiftPesa</a>",
-      "markdown": "Source: [SwiftPesa](https://swiftpesa.co.ke/developers/)",
-      "url": "https://swiftpesa.co.ke/developers/"
+      "text": "Source: Mulabase (https://mulabase.com/developers/)",
+      "html": "Source: <a href=\"https://mulabase.com/developers/\">Mulabase</a>",
+      "markdown": "Source: [Mulabase](https://mulabase.com/developers/)",
+      "url": "https://mulabase.com/developers/"
     },
     "disclaimer": "For information only. Rates and fees change; check the official sources listed with each record before filing or paying.",
-    "docs": "https://swiftpesa.co.ke/developers/",
-    "apiVersion": "1.0.0"
+    "docs": "https://mulabase.com/developers/",
+    "apiVersion": "1.1.0"
   }
 }

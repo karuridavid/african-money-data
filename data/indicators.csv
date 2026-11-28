@@ -12,10 +12,10 @@ ng,policy-rate,Central bank rate,23,percent,2026-11-24,"Central Bank of Nigeria:
 ke,inflation,Inflation,6.6,percent,2026-08-15,Central Bank of Kenya: inflation rates,https://www.centralbank.go.ke/inflation-rates/
 ke,inflation,Inflation,6.8,percent,2026-09-15,"Citizen Digital, citing KNBS",https://citizen.digital/article/kenyas-inflation-rises-to-73-in-october-as-food-and-fuel-prices-surge-n393084
 ke,inflation,Inflation,7.3,percent,2026-10-15,"Citizen Digital, citing KNBS",https://citizen.digital/article/kenyas-inflation-rises-to-73-in-october-as-food-and-fuel-prices-surge-n393084
+ls,inflation,Inflation,2.6,percent,2026-08-15,Central Bank of Lesotho: inflation 2.6% (August 2026),https://centralbank.org.ls/
 ng,inflation,Inflation,15.39,percent,2026-08-15,"Peoples Gazette, citing NBS",https://gazettengr.com/?p=509828
 ng,inflation,Inflation,14.63,percent,2026-09-15,"Peoples Gazette, citing NBS",https://gazettengr.com/?p=509828
 ng,inflation,Inflation,14.06,percent,2026-10-15,"Blueprint, citing NBS: inflation eased to 14.06% in October 2026",https://blueprint.ng/inflation-eased-to-14-06-in-october-2026-nbs/
-ls,inflation,Inflation,2.6,percent,2026-08-15,Central Bank of Lesotho: inflation 2.6% (August 2026),https://centralbank.org.ls/
 gh,inflation,Inflation,5,percent,2026-08-15,"Rio Times, citing Ghana Statistical Service",https://www.riotimesonline.com/ghana-inflation-rises-october-2026/
 gh,inflation,Inflation,5.2,percent,2026-09-15,"Rio Times, citing Ghana Statistical Service",https://www.riotimesonline.com/ghana-inflation-rises-october-2026/
 gh,inflation,Inflation,5.5,percent,2026-10-15,"Rio Times, citing Ghana Statistical Service",https://www.riotimesonline.com/ghana-inflation-rises-october-2026/
@@ -25,6 +25,7 @@ ug,inflation,Inflation,4.6,percent,2026-09-15,"Reuters via Polity, citing UBOS",
 ug,inflation,Inflation,5.8,percent,2026-10-15,"Uganda Bureau of Statistics: Consumer Price Index, October 2026",https://www.ubos.org/2026/11/02/consumer-price-index-october-2026/
 zm,inflation,Inflation,6.1,percent,2026-09-15,"Bank of Zambia: MPC Statement, September 2026 (inflation 6.1%)",https://www.boz.zm/news-detail/f1aabd7b-2c5c-4919-899e-67b712353582
 zm,inflation,Inflation,6.3,percent,2026-10-15,"Diggers News, citing ZamStats: inflation rises to 6.3%",https://diggers.news/business/2026/10/30/inflation-rises-to-6-3/
+zm,inflation,Inflation,6.4,percent,2026-11-15,"Zambia Monitor, citing ZamStats: inflation rises to 6.4%",https://www.zambiamonitor.com/zambias-inflation-rate-rises-to-6-4-as-trade-deficit-widens/
 ls,policy-rate,Central bank rate,7,percent,2026-09-24,Central Bank of Lesotho: CBL policy rate 7.0%,https://centralbank.org.ls/
 gh,policy-rate,Central bank rate,14,percent,2026-09-25,GNA: BoG keeps the policy rate at 14% for a third time,https://gna.org.gh/2026/09/bog-maintains-policy-rate-at-14-per-cent-for-third-time/
 gh,policy-rate,Central bank rate,11,percent,2026-11-18,Graphic Online: Bank of Ghana lowers the Monetary Policy Rate to 11%,https://www.graphic.com.gh/business/business-news/bank-of-ghana-cuts-monetary-policy-rate-to-11.html
@@ -32,8 +33,8 @@ zw,policy-rate,Central bank rate,27.5,percent,2026-09-28,BusinessDay: Zimbabwe's
 zm,policy-rate,Central bank rate,10.75,percent,2026-09-30,"Bank of Zambia: Monetary Policy Committee Statement, September 2026",https://www.boz.zm/news-detail/f1aabd7b-2c5c-4919-899e-67b712353582
 tz,policy-rate,Central bank rate,6.25,percent,2026-10-07,"Bank of Tanzania: Monetary Policy Report, October 2026 (CBR kept at 6.25%)",https://www.bot.go.tz/Publications/Regular/Monetary%20policy%20report/en/2026101312511941.pdf
 ug,policy-rate,Central bank rate,12,percent,2026-10-14,Nairametrics: Bank of Uganda raises its rate to 12% (from 9.75%),https://nairametrics.com/2026/10/14/bank-of-uganda-raises-benchmark-interest-rate-to-12-amid-currency-inflation-pressures/
-bw,inflation,Inflation,7.6,percent,2026-10-15,Bank of Botswana: headline inflation 7.6% in October 2026,https://www.bankofbotswana.bw/
 mw,inflation,Inflation,18.6,percent,2026-10-15,National Statistical Office of Malawi: headline inflation 18.6% (October 2026),https://www.nsomalawi.mw/
+bw,inflation,Inflation,7.6,percent,2026-10-15,Bank of Botswana: headline inflation 7.6% in October 2026,https://www.bankofbotswana.bw/
 na,policy-rate,Central bank rate,7,percent,2026-10-28,New Era: Central bank hikes repo rate to 7%,https://neweralive.na/central-bank-hikes-repo-rate-to-7/
-mw,policy-rate,Central bank rate,24,percent,2026-10-29,Trading Economics: Reserve Bank of Malawi holds the policy rate at 24%,https://tradingeconomics.com/malawi/interest-rate
 bw,policy-rate,Central bank rate,5.5,percent,2026-10-29,CNBC Africa (Reuters): Botswana holds interest rates steady,https://www.cnbcafrica.com/2026/botswana-holds-interest-rates-steady-keeps-watch-on-fuel-and-el-nino-risks
+mw,policy-rate,Central bank rate,24,percent,2026-10-29,Trading Economics: Reserve Bank of Malawi holds the policy rate at 24%,https://tradingeconomics.com/malawi/interest-rate

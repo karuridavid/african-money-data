@@ -1,6 +1,6 @@
 name: Update dataset
 
-# Weekly rebuild from the public SwiftPesa API. When anything changed:
+# Weekly rebuild from the public Mulabase API. When anything changed:
 # commit, tag a release (Zenodo archives each release with a DOI), then
 # mirror to Hugging Face and Kaggle if their secrets are set.
 on:

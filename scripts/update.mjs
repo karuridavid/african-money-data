@@ -1,11 +1,11 @@
-// Rebuilds the dataset from the public SwiftPesa Open Data API.
+// Rebuilds the dataset from the public Mulabase Open Data API.
 // Reads only the public API (never a database), so nothing private can get in.
 //
-//   node scripts/update.mjs                # from https://swiftpesa.co.ke
+//   node scripts/update.mjs                # from https://mulabase.com
 //   API_BASE=http://localhost:3123/api/open/v1 node scripts/update.mjs
 import { mkdir, writeFile, readFile } from "node:fs/promises";
 
-const API = (process.env.API_BASE ?? "https://swiftpesa.co.ke/api/open/v1").replace(/\/$/, "");
+const API = (process.env.API_BASE ?? "https://mulabase.com/api/open/v1").replace(/\/$/, "");
 const ROOT = new URL("..", import.meta.url);
 const DATA = new URL("data/", ROOT);
 
@@ -45,7 +45,7 @@ for (const url of index.endpoints.exports) {
     format: csv ? "csv" : "json",
     mediatype: csv ? "text/csv" : "application/json",
     description: descriptions[name] ?? "",
-    sources: [{ title: "SwiftPesa Open Data API", path: url }],
+    sources: [{ title: "Mulabase Open Data API", path: url }],
   };
   if (csv) {
     const header = body.slice(0, body.indexOf("\n")).split(",");

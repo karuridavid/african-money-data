@@ -1,21 +1,21 @@
 country,calculator,currency,period,kind,key,label,base,rate,brackets,fixed,min,max,reduces_taxable,verified_at,source_page
-ke,kenya-paye-calculator,KES,month,deduction,nssf,NSSF (Tier I + II),gross,,"[{""rate"":0.06,""upTo"":108000},{""rate"":0,""upTo"":null}]",,,,true,2026-09-24,https://swiftpesa.co.ke/calculator/kenya-paye-calculator/
-ke,kenya-paye-calculator,KES,month,deduction,shif,SHIF (2.75%),gross,0.0275,,,300,,true,2026-09-24,https://swiftpesa.co.ke/calculator/kenya-paye-calculator/
-ke,kenya-paye-calculator,KES,month,deduction,ahl,Housing levy (1.5%),gross,0.015,,,,,true,2026-09-24,https://swiftpesa.co.ke/calculator/kenya-paye-calculator/
-ke,kenya-paye-calculator,KES,month,relief,,Personal relief,,,,2400,,,,2026-09-24,https://swiftpesa.co.ke/calculator/kenya-paye-calculator/
-ng,nigeria-paye-tax-calculator,NGN,year,deduction,pension,Pension (8%),input:pensionable,0.08,,,,,true,2026-10-13,https://swiftpesa.co.ke/calculator/nigeria-paye-tax-calculator/
-ng,nigeria-paye-tax-calculator,NGN,year,deduction,nhf,NHF (2.5%),input:nhfBasic,0.025,,,,,true,2026-10-13,https://swiftpesa.co.ke/calculator/nigeria-paye-tax-calculator/
-ng,nigeria-paye-tax-calculator,NGN,year,allowance,,Rent relief,input:rent,0.2,,,,500000,true,2026-10-13,https://swiftpesa.co.ke/calculator/nigeria-paye-tax-calculator/
-za,south-africa-income-tax-calculator,ZAR,year,deduction,uif,"UIF (1%, capped)",gross,,"[{""rate"":0.01,""upTo"":212544},{""rate"":0,""upTo"":null}]",,,,false,2026-09-27,https://swiftpesa.co.ke/calculator/south-africa-income-tax-calculator/
-za,south-africa-income-tax-calculator,ZAR,year,relief,,Primary rebate (under 65),,,,17820,,,,2026-09-27,https://swiftpesa.co.ke/calculator/south-africa-income-tax-calculator/
-zm,zambia-paye-calculator,ZMW,month,deduction,napsa,NAPSA (5%),gross,0.05,,,,1861.8,false,2026-11-09,https://swiftpesa.co.ke/calculator/zambia-paye-calculator/
-zm,zambia-paye-calculator,ZMW,month,deduction,nhima,NHIMA (1%),gross,0.01,,,,,false,2026-11-09,https://swiftpesa.co.ke/calculator/zambia-paye-calculator/
-mw,malawi-paye-calculator,MWK,month,deduction,pension,Pension contribution,input:pension,1,,,,,true,2026-11-09,https://swiftpesa.co.ke/calculator/malawi-paye-calculator/
-na,namibia-paye-calculator,NAD,month,deduction,ssc,Social Security (0.9%),gross,0.009,,,,112.5,false,2026-11-09,https://swiftpesa.co.ke/calculator/namibia-paye-calculator/
-na,namibia-paye-calculator,NAD,month,deduction,pension,Pension / retirement annuity,input:pension,1,,,,12500,true,2026-11-09,https://swiftpesa.co.ke/calculator/namibia-paye-calculator/
-ls,lesotho-paye-calculator,LSL,month,relief,,Personal tax credit,,,,1020,,,,2026-11-09,https://swiftpesa.co.ke/calculator/lesotho-paye-calculator/
-gh,ghana-paye-calculator,GHS,month,deduction,ssnit,SSNIT (5.5%),gross,0.055,,,,3795,true,2026-10-07,https://swiftpesa.co.ke/calculator/ghana-paye-calculator/
-tz,tanzania-paye-calculator,TZS,month,deduction,nssf,NSSF (10%),gross,0.1,,,,,true,2026-10-03,https://swiftpesa.co.ke/calculator/tanzania-paye-calculator/
-ug,uganda-paye-calculator,UGX,month,deduction,nssf,NSSF (5%),gross,0.05,,,,,false,2026-10-05,https://swiftpesa.co.ke/calculator/uganda-paye-calculator/
-ke,nssf-calculator-kenya,KES,month,deduction,nssfTier1,"NSSF Tier I (6% on the first KES 9,000)",gross,,"[{""rate"":0.06,""upTo"":9000},{""rate"":0,""upTo"":null}]",,,,true,2026-10-17,https://swiftpesa.co.ke/calculator/nssf-calculator-kenya/
-ke,nssf-calculator-kenya,KES,month,deduction,nssfTier2,"NSSF Tier II (6% from KES 9,000 to KES 108,000)",gross,,"[{""rate"":0,""upTo"":9000},{""rate"":0.06,""upTo"":108000},{""rate"":0,""upTo"":null}]",,,,true,2026-10-17,https://swiftpesa.co.ke/calculator/nssf-calculator-kenya/
+ke,kenya-paye-calculator,KES,month,deduction,nssf,NSSF (Tier I + II),gross,,"[{""rate"":0.06,""upTo"":108000},{""rate"":0,""upTo"":null}]",,,,true,2026-09-24,https://mulabase.com/calculator/kenya-paye-calculator/
+ke,kenya-paye-calculator,KES,month,deduction,shif,SHIF (2.75%),gross,0.0275,,,300,,true,2026-09-24,https://mulabase.com/calculator/kenya-paye-calculator/
+ke,kenya-paye-calculator,KES,month,deduction,ahl,Housing levy (1.5%),gross,0.015,,,,,true,2026-09-24,https://mulabase.com/calculator/kenya-paye-calculator/
+ke,kenya-paye-calculator,KES,month,relief,,Personal relief,,,,2400,,,,2026-09-24,https://mulabase.com/calculator/kenya-paye-calculator/
+ng,nigeria-paye-tax-calculator,NGN,year,deduction,pension,Pension (8%),input:pensionable,0.08,,,,,true,2026-10-13,https://mulabase.com/calculator/nigeria-paye-tax-calculator/
+ng,nigeria-paye-tax-calculator,NGN,year,deduction,nhf,NHF (2.5%),input:nhfBasic,0.025,,,,,true,2026-10-13,https://mulabase.com/calculator/nigeria-paye-tax-calculator/
+ng,nigeria-paye-tax-calculator,NGN,year,allowance,,Rent relief,input:rent,0.2,,,,500000,true,2026-10-13,https://mulabase.com/calculator/nigeria-paye-tax-calculator/
+za,south-africa-income-tax-calculator,ZAR,year,deduction,uif,"UIF (1%, capped)",gross,,"[{""rate"":0.01,""upTo"":212544},{""rate"":0,""upTo"":null}]",,,,false,2026-09-27,https://mulabase.com/calculator/south-africa-income-tax-calculator/
+za,south-africa-income-tax-calculator,ZAR,year,relief,,Primary rebate (under 65),,,,17820,,,,2026-09-27,https://mulabase.com/calculator/south-africa-income-tax-calculator/
+zm,zambia-paye-calculator,ZMW,month,deduction,napsa,NAPSA (5%),gross,0.05,,,,1861.8,false,2026-11-09,https://mulabase.com/calculator/zambia-paye-calculator/
+zm,zambia-paye-calculator,ZMW,month,deduction,nhima,NHIMA (1%),gross,0.01,,,,,false,2026-11-09,https://mulabase.com/calculator/zambia-paye-calculator/
+mw,malawi-paye-calculator,MWK,month,deduction,pension,Pension contribution,input:pension,1,,,,,true,2026-11-09,https://mulabase.com/calculator/malawi-paye-calculator/
+na,namibia-paye-calculator,NAD,month,deduction,ssc,Social Security (0.9%),gross,0.009,,,,112.5,false,2026-11-09,https://mulabase.com/calculator/namibia-paye-calculator/
+na,namibia-paye-calculator,NAD,month,deduction,pension,Pension / retirement annuity,input:pension,1,,,,12500,true,2026-11-09,https://mulabase.com/calculator/namibia-paye-calculator/
+ls,lesotho-paye-calculator,LSL,month,relief,,Personal tax credit,,,,1020,,,,2026-11-09,https://mulabase.com/calculator/lesotho-paye-calculator/
+gh,ghana-paye-calculator,GHS,month,deduction,ssnit,SSNIT (5.5%),gross,0.055,,,,3795,true,2026-10-07,https://mulabase.com/calculator/ghana-paye-calculator/
+tz,tanzania-paye-calculator,TZS,month,deduction,nssf,NSSF (10%),gross,0.1,,,,,true,2026-10-03,https://mulabase.com/calculator/tanzania-paye-calculator/
+ug,uganda-paye-calculator,UGX,month,deduction,nssf,NSSF (5%),gross,0.05,,,,,false,2026-10-05,https://mulabase.com/calculator/uganda-paye-calculator/
+ke,nssf-calculator-kenya,KES,month,deduction,nssfTier1,"NSSF Tier I (6% on the first KES 9,000)",gross,,"[{""rate"":0.06,""upTo"":9000},{""rate"":0,""upTo"":null}]",,,,true,2026-10-17,https://mulabase.com/calculator/nssf-calculator-kenya/
+ke,nssf-calculator-kenya,KES,month,deduction,nssfTier2,"NSSF Tier II (6% from KES 9,000 to KES 108,000)",gross,,"[{""rate"":0,""upTo"":9000},{""rate"":0.06,""upTo"":108000},{""rate"":0,""upTo"":null}]",,,,true,2026-10-17,https://mulabase.com/calculator/nssf-calculator-kenya/

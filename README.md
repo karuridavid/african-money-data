@@ -43,9 +43,9 @@ Open data on the money rules people across Africa deal with every day: what come
 - **Kenya vehicle CRSP**: KRA's Current Retail Selling Prices, which import duty is worked out from.
 - **Central bank indicators**: policy rates, inflation and Treasury bill yields, every reading with its source.
 
-Every row says when it was last checked against the official source and links to the SwiftPesa page it comes from, which lists those sources (revenue authorities, central banks, mobile money operators).
+Every row says when it was last checked against the official source and links to the Mulabase page it comes from, which lists those sources (revenue authorities, central banks, mobile money operators).
 
-The data is updated weekly from the [SwiftPesa Open Data API](https://swiftpesa.co.ke/developers/), which powers the calculators on [swiftpesa.co.ke](https://swiftpesa.co.ke/). Each change is tagged as a release and archived on [Zenodo](https://doi.org/10.5281/zenodo.24561517). Mirrors: [Hugging Face](https://huggingface.co/datasets/swiftpesa/african-money-data) and Kaggle.
+The data is updated weekly from the [Mulabase Open Data API](https://mulabase.com/developers/), which powers the calculators on [mulabase.com](https://mulabase.com/). Each change is tagged as a release and archived on [Zenodo](https://doi.org/10.5281/zenodo.24561517). Mirrors: [Hugging Face](https://huggingface.co/datasets/mulabase/african-money-data) and Kaggle.
 
 ## Files
 
@@ -68,22 +68,22 @@ Rates in the rules are decimals (`0.3` = 30%) unless the column name says `pct`.
 The same data plus calculations, with no key needed. Every calculation includes a plain-English summary:
 
 ```bash
-curl -L "https://swiftpesa.co.ke/api/open/v1/paye/kenya/?gross=150k"
+curl -L "https://mulabase.com/api/open/v1/paye/kenya/?gross=150k"
 # "On KES 150,000 a month you take home KES 103,618.15: KES 33,526.85 income tax and
 #  KES 12,855 in NSSF, SHIF, Housing levy. Effective tax rate 22.4%, marginal rate 30%."
 
-curl -L "https://swiftpesa.co.ke/api/open/v1/mobile-money/ghana/?amount=500"
-curl -L "https://swiftpesa.co.ke/api/open/v1/countries/south-africa/"
+curl -L "https://mulabase.com/api/open/v1/mobile-money/ghana/?amount=500"
+curl -L "https://mulabase.com/api/open/v1/countries/south-africa/"
 ```
 
-Docs: https://swiftpesa.co.ke/developers/ · OpenAPI: https://swiftpesa.co.ke/api/open/v1/openapi.json
+Docs: https://mulabase.com/developers/ · OpenAPI: https://mulabase.com/api/open/v1/openapi.json
 
 ## Licence and credit
 
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Use it for anything, commercial or not, as long as you credit SwiftPesa with a link:
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Use it for anything, commercial or not, as long as you credit Mulabase with a link:
 
 ```html
-Source: <a href="https://swiftpesa.co.ke/developers/">SwiftPesa</a>
+Source: <a href="https://mulabase.com/developers/">Mulabase</a>
 ```
 
 If you show figures for one calculator, link to that calculator's page instead (the `source_page` column). For papers, cite the DOI [10.5281/zenodo.24561517](https://doi.org/10.5281/zenodo.24561517) (always the latest version) or use `CITATION.cff`.

@@ -2,11 +2,11 @@
 
 ## Data (`data/`, `datapackage.json`)
 
-Copyright SwiftPesa. Licensed under the Creative Commons Attribution 4.0 International licence (CC BY 4.0).
+Copyright Mulabase. Licensed under the Creative Commons Attribution 4.0 International licence (CC BY 4.0).
 Full legal code: https://creativecommons.org/licenses/by/4.0/legalcode
 
 You may share and adapt the data for any purpose, including commercially, provided you give appropriate credit.
-Credit SwiftPesa with a link to https://swiftpesa.co.ke/developers/ (or to the calculator page in the row's `source_page` column),
+Credit Mulabase with a link to https://mulabase.com/developers/ (or to the calculator page in the row's `source_page` column),
 and indicate if you made changes.
 
 The underlying rates are published by revenue authorities, central banks and mobile money operators; each record lists its sources.
@@ -15,7 +15,7 @@ The underlying rates are published by revenue authorities, central banks and mob
 
 MIT License
 
-Copyright (c) SwiftPesa
+Copyright (c) Mulabase
 
 Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files
 (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge,

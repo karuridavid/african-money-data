@@ -2,8 +2,8 @@
   "profile": "data-package",
   "name": "african-money-data",
   "title": "African Money Data: PAYE tax bands, payroll deductions, mobile money charges and central bank rates",
-  "description": "Open data on the money rules that shape everyday finances in African countries: PAYE and income tax bands, payroll deductions and reliefs, mobile money and bank transfer charges, SACCO dividends, Kenya's KRA vehicle CRSP schedule, and central bank indicators. Every record links to its official sources and the date it was last verified. Built from the SwiftPesa Open Data API.",
-  "homepage": "https://swiftpesa.co.ke/developers/",
+  "description": "Open data on the money rules that shape everyday finances in African countries: PAYE and income tax bands, payroll deductions and reliefs, mobile money and bank transfer charges, SACCO dividends, Kenya's KRA vehicle CRSP schedule, and central bank indicators. Every record links to its official sources and the date it was last verified. Built from the Mulabase Open Data API.",
+  "homepage": "https://mulabase.com/developers/",
   "version": "1.0.0",
   "licenses": [
     {
@@ -14,8 +14,8 @@
   ],
   "contributors": [
     {
-      "title": "SwiftPesa",
-      "path": "https://swiftpesa.co.ke/",
+      "title": "Mulabase",
+      "path": "https://mulabase.com/",
       "role": "author"
     }
   ],
@@ -45,8 +45,8 @@
       "description": "Income tax (PAYE) bands by country: one row per band.",
       "sources": [
         {
-          "title": "SwiftPesa Open Data API",
-          "path": "https://swiftpesa.co.ke/api/open/v1/export/paye-bands.csv"
+          "title": "Mulabase Open Data API",
+          "path": "https://mulabase.com/api/open/v1/export/paye-bands.csv"
         }
       ],
       "schema": {
@@ -93,8 +93,8 @@
       "description": "Payroll deductions (social security, health, housing levies), reliefs and allowances that feed into PAYE.",
       "sources": [
         {
-          "title": "SwiftPesa Open Data API",
-          "path": "https://swiftpesa.co.ke/api/open/v1/export/paye-deductions.csv"
+          "title": "Mulabase Open Data API",
+          "path": "https://mulabase.com/api/open/v1/export/paye-deductions.csv"
         }
       ],
       "schema": {
@@ -159,8 +159,8 @@
       "description": "Mobile money charges: one row per amount band and transaction type. fee_pct is a percentage of the amount, capped at fee_cap.",
       "sources": [
         {
-          "title": "SwiftPesa Open Data API",
-          "path": "https://swiftpesa.co.ke/api/open/v1/export/mobile-money-tariffs.csv"
+          "title": "Mulabase Open Data API",
+          "path": "https://mulabase.com/api/open/v1/export/mobile-money-tariffs.csv"
         }
       ],
       "schema": {
@@ -216,8 +216,8 @@
       "description": "Bank transfer fees (e.g. PesaLink) by bank and amount band, before any tax noted in tax_rate.",
       "sources": [
         {
-          "title": "SwiftPesa Open Data API",
-          "path": "https://swiftpesa.co.ke/api/open/v1/export/bank-transfer-fees.csv"
+          "title": "Mulabase Open Data API",
+          "path": "https://mulabase.com/api/open/v1/export/bank-transfer-fees.csv"
         }
       ],
       "schema": {
@@ -273,8 +273,8 @@
       "description": "SACCO dividend rates on share capital and interest rates on deposits, in percent.",
       "sources": [
         {
-          "title": "SwiftPesa Open Data API",
-          "path": "https://swiftpesa.co.ke/api/open/v1/export/sacco-dividends.csv"
+          "title": "Mulabase Open Data API",
+          "path": "https://mulabase.com/api/open/v1/export/sacco-dividends.csv"
         }
       ],
       "schema": {
@@ -315,8 +315,8 @@
       "description": "Central bank policy rates, inflation and Treasury bill yields, every reading with its official source.",
       "sources": [
         {
-          "title": "SwiftPesa Open Data API",
-          "path": "https://swiftpesa.co.ke/api/open/v1/export/indicators.csv"
+          "title": "Mulabase Open Data API",
+          "path": "https://mulabase.com/api/open/v1/export/indicators.csv"
         }
       ],
       "schema": {
@@ -347,7 +347,7 @@
           }
         ]
       },
-      "rows": 38
+      "rows": 39
     },
     {
       "name": "kenya-car-crsp",
@@ -357,8 +357,8 @@
       "description": "KRA Current Retail Selling Prices (CRSP) for vehicles in Kenya, the values import duty is worked out from. Restructured from KRA's published schedule. fuel: p petrol, d diesel, e electric.",
       "sources": [
         {
-          "title": "SwiftPesa Open Data API",
-          "path": "https://swiftpesa.co.ke/api/open/v1/export/kenya-car-crsp.csv"
+          "title": "Mulabase Open Data API",
+          "path": "https://mulabase.com/api/open/v1/export/kenya-car-crsp.csv"
         }
       ],
       "schema": {
@@ -405,8 +405,8 @@
       "description": "Every public calculator in full: rules, inputs, official sources and verification dates.",
       "sources": [
         {
-          "title": "SwiftPesa Open Data API",
-          "path": "https://swiftpesa.co.ke/api/open/v1/export/calculators.json"
+          "title": "Mulabase Open Data API",
+          "path": "https://mulabase.com/api/open/v1/export/calculators.json"
         }
       ]
     }
